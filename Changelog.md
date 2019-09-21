@@ -1,6 +1,9 @@
 # Cortex Command Community Project Bender
 ## Changelog
 
+#### Update 1.2.1 - 22 Sep 2019
+- BMP Indexing - Fixed issue in BMP Writer that caused saved BMPs to be messed up in some image viewers/editors. 
+
 #### Update 1.2 - 21 Sep 2019
 - Now supports saving Indexed BMPs in CC palette (Slow process).
 
