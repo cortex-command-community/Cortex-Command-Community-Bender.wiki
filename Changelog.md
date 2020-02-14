@@ -1,6 +1,9 @@
 # Cortex Command Community Project Bender
 ## Changelog
 
+#### Update 1.2.2 - 14 Feb 2020
+- Now loads directly into editor instead of greeting window.
+
 #### Update 1.2.1 - 22 Sep 2019
 - BMP Indexing - Fixed issue in BMP Writer that caused saved BMPs to be messed up in some image viewers/editors. 
 
