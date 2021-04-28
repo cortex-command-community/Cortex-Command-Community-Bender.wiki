@@ -1,6 +1,9 @@
 # Cortex Command Community Project Bender
 ## Changelog
 
+#### Update 2.0.1 - 28 Apr 2021
+- Save as Frames - Fixed incorrect leading zeros in frame number when saving 10 or more frames.
+
 #### Update 2.0.0 - 04 Mar 2021
 - Editor Window can now be resized.
 - Changes to GUI layout.
